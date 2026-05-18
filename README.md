@@ -12,5 +12,6 @@
 𐔌՞ ܸ.ˬ.ܸ՞𐦯 ˢᵘʳᵗᵃˡᵒᵍᶦ ˣ ʸᵘᵉˡᶦᵃⁿᵍ ⁽ᵐʸ ᵒᶜ⁾ ᴿᵉᵃˡⁿᵉˢˢ⟡ ݁₊ 
 
 
-![17758521470704833300282083476913](https://github.com/user-attachments/assets/1a9cffcb-752b-48ce-b9fc-ae2a40f6e5f7)
+<img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
+
 
