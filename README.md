@@ -17,3 +17,4 @@
 <p align="center" > ────୨ৎ────
   
 <p align="center"> ᴹᵉˢˢʸ ʸᵘᵉˡᶦᵃⁿᵍ ʳᵉᶠ ˢʰᵉᵉᵗ ⁽ʷᶦˡˡ ᵘᵖᵈᵃᵗᵉ ˡᵃᵗᵉʳ⁾. ݁₊ 
+<img width="2048" height="2048" alt="Untitled562_20260520134823" src="https://github.com/user-attachments/assets/95b6ea70-498d-470d-a922-93b7102a1002" />
