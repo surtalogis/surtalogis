@@ -14,4 +14,6 @@
 
 <img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
 
-
+<p align="center" > ────୨ৎ────
+  
+<p align="center"> ᴹᵉˢˢʸ ʸᵘᵉˡᶦᵃⁿᵍ ʳᵉᶠ ˢʰᵉᵉᵗ ⁽ʷᶦˡˡ ᵘᵖᵈᵃᵗᵉ ˡᵃᵗᵉʳ⁾. ݁₊ 
