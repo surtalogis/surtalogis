@@ -8,7 +8,7 @@
 ---
 
 <p align="center">૮꒰˶• ·̭ •̥˶ ꒱ა
-<p align="center">⟡
+<p align="center">
 
 <p align="center">┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
 <p align="center">
