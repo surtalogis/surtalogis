@@ -10,7 +10,7 @@
 <p align="center">૮꒰˶• ·̭ •̥˶ ꒱ა
 <p align="center">
 
-<p align="center">𑣲ᢉ𐭩┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
+<p align="center">𑣲ᢉ┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
 <p align="center">
   
 <p align="center">
