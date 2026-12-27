@@ -15,8 +15,6 @@
 <img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
 
 
-<img width="1079" height="890" alt="Screenshot_20260701_100146_ibisPaint X" src="https://github.com/user-attachments/assets/61a2c741-c4f0-4f76-82d1-2d58bc30f9aa" />
-
 
 
 <p align="center" > ────୨ৎ────
