@@ -2,14 +2,16 @@
   
   ![Views](https://komarev.com/ghpvc/?username=Moon-Jellie&color=9277CB&label=݁˖Ი𐑼⋆&<p=align="center">&base=1000)
 
-<p align="right">
+<p align="center">
+ ݁ ⟡ˢᵘʳᵗᵃˡᵒᵍᶦ ˣ ʸᵘᵉˡᶦᵃⁿᵍ ⁽ᵐʸ ᵒᶜ⁾ ᴿᵉᵃˡⁿᵉˢˢ⟡ ݁ ݁
 
+---
 
   <p align="center">┏═══˗ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗═══┓
 <p align="center">
   
 <p align="center">
-𐔌՞ ܸ.ˬ.ܸ՞𐦯 ˢᵘʳᵗᵃˡᵒᵍᶦ ˣ ʸᵘᵉˡᶦᵃⁿᵍ ⁽ᵐʸ ᵒᶜ⁾ ᴿᵉᵃˡⁿᵉˢˢ⟡ ݁₊ 
+
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&redirect=true">
@@ -20,8 +22,8 @@
   <p align="left">
 </p>
 
+---
 <img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
-
 
 
 
