@@ -7,7 +7,8 @@
 
 ---
 
-  <p align="center">┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
+
+<p align="center">┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
 <p align="center">
   
 <p align="center">
@@ -24,7 +25,10 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=9586b3&bar_color_cover=false">
  
   ---
-    
+  
+<details align="center">
+ <summary>𐔌՞ ܸ.ˬ.ܸ՞𐦯</summary>
+  <br>
 <img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
 
 
