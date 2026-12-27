@@ -7,6 +7,8 @@
 
 ---
 
+<p align="center">૮꒰˶• ·̭ •̥˶ ꒱ა
+<p align="center">⟡
 
 <p align="center">┏═══˗ ˏˋ ✦ ࿐࿔˚ *✦ ˊ˗ ═══┓
 <p align="center">
@@ -27,8 +29,10 @@
   ---
   
 <details align="center">
- <summary>𐔌՞ ܸ.ˬ.ܸ՞𐦯</summary>
+ <summary>⋆ᵉˣᵗʳᵃ⋆</summary>
   <br>
+  ‿︵୨˚̣̣̣͙୧ - ୨˚̣̣̣͙୧‿︵
+  
 <img width="1079" height="1034" alt="Screenshot_20260514_175515_ibisPaint_X" src="https://github.com/user-attachments/assets/3c80e29c-e888-4b6e-88be-1141502fdcc5" />
 
 
