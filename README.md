@@ -25,11 +25,11 @@
 <p align="center">
   
 <p align="center">
-
+<p align="center"><sub>❞ ᴰᵒ ʸᵒᵘ ᵏⁿᵒʷ ᵗʰᵃᵗ ᵒⁿᵉ ᵈᵃʸ ᴵ'ˡˡ ᵏᶦˡˡ ʸᵒᵘˀ ᴵ ʷᵒⁿ'ᵗ ᵈᵒ ᶦᵗ ᵇᵉᶜᵃᵘˢᵉ ᴵ'ᵐ ⁿᵒ ˡᵒⁿᵍᵉʳ ᶦⁿ ˡᵒᵛᵉ ʷᶦᵗʰ ʸᵒᵘ, ᵒʳ ᵇᵉᶜᵃᵘˢᵉ ᴵ'ᵐ ʲᵉᵃˡᵒᵘˢ,
   <p align="center">
 
 ![hippo](https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyM2M3NWFwb2kybjNpZGp5OWRobzdxNXJpcWpjYjVwMjM2MnVhOWtxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/T9XkWtyIfmsEQ421JD/giphy.gif)
-<p align="center"><sub>❞ ᴰᵒ ʸᵒᵘ ᵏⁿᵒʷ ᵗʰᵃᵗ ᵒⁿᵉ ᵈᵃʸ ᴵ'ˡˡ ᵏᶦˡˡ ʸᵒᵘˀ ᴵ ʷᵒⁿ'ᵗ ᵈᵒ ᶦᵗ ᵇᵉᶜᵃᵘˢᵉ ᴵ'ᵐ ⁿᵒ ˡᵒⁿᵍᵉʳ ᶦⁿ ˡᵒᵛᵉ ʷᶦᵗʰ ʸᵒᵘ, ᵒʳ ᵇᵉᶜᵃᵘˢᵉ ᴵ'ᵐ ʲᵉᵃˡᵒᵘˢ, ᵇᵘᵗ—ᴵ'ˡˡ ʲᵘˢᵗ ᵏᶦˡˡ ʸᵒᵘ ᶠᵒʳ ⁿᵒ ᵇᵉᵗᵗᵉʳ ʳᵉᵃˢᵒⁿ ᵗʰᵃᵗ ᴵ ˢᵒᵐᵉᵗᶦᵐᵉˢ ˡᵒⁿᵍ ᵗᵒ ᵈᵉᵛᵒᵘʳ ʸᵒᵘ ❞
+<p align="center"><sub>, ᵇᵘᵗ—ᴵ'ˡˡ ʲᵘˢᵗ ᵏᶦˡˡ ʸᵒᵘ ᶠᵒʳ ⁿᵒ ᵇᵉᵗᵗᵉʳ ʳᵉᵃˢᵒⁿ ᵗʰᵃᵗ ᴵ ˢᵒᵐᵉᵗᶦᵐᵉˢ ˡᵒⁿᵍ ᵗᵒ ᵈᵉᵛᵒᵘʳ ʸᵒᵘ ❞
 <br>
   <br>
  <p align="center">𑣲ᢉ╚═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╝𑣲ᢉ
