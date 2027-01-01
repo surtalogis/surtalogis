@@ -33,13 +33,18 @@
   </a>
   
 <p align="center">
-     <a href="https://pearlescentdream.straw.page/"><img src="https://img.shields.io/badge/%20ˢᵗʳᵃʷ.-C0C0C0?style=flat&textColor=white"    <p align="center">
+     <a href="https://pearlescentdream.straw.page/"><img src="https://img.shields.io/badge/%20ˢᵗʳᵃʷ.-C0C0C0?style=flat&textColor=white"   <p align="center"
      <a 
        <p align="center">
      <a href="https://littledove.atabook.org/"><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-9277CB?style=flat&textColor=white"
                                                   <p align="center">
-       <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-C0C0C0?style=flat&textColor=white"              
-    
+       <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-C0C0C0?style=flat&textColor=white"             
+       <p align="center">                                         
+                                              
+<br>
+                                                
+  <br>     
+                
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=9586b3&bar_color_cover=false">
