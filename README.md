@@ -11,7 +11,7 @@
 <p align="center">૮꒰˶• ·̭ •̥˶ ꒱ა
 <p align="center">
 
-<p align="center">𑣲ᢉ╔═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╗
+<p align="center">𑣲ᢉ╔═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╗𑣲ᢉ
 <p align="center">
   
 <p align="center">
@@ -21,7 +21,7 @@
 ![hippo](https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyM2M3NWFwb2kybjNpZGp5OWRobzdxNXJpcWpjYjVwMjM2MnVhOWtxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/T9XkWtyIfmsEQ421JD/giphy.gif)
 
 
- <p align="right">╚═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╝𑣲ᢉ𐭩
+ <p align="center">𑣲ᢉ╚═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╝𑣲ᢉ
   </a>
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&redirect=true">
