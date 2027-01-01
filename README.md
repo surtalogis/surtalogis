@@ -4,7 +4,7 @@
 
 <p align="center">
   
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crimson&pause=1000&color=F7F7F786&center=true&vCenter=true&width=435&lines=%DD%81+%E2%9F%A1%CB%A2%E1%B5%98%CA%B3%E1%B5%97%E1%B5%83%CB%A1%E1%B5%92%E1%B5%8D%E1%B6%A6+%CB%A3+%CA%B8%E1%B5%98%E1%B5%89%CB%A1%E1%B6%A6%E1%B5%83%E2%81%BF%E1%B5%8D+%E2%81%BD%E1%B5%90%CA%B8+%E1%B5%92%E1%B6%9C%E2%81%BE+%E1%B4%BF%E1%B5%89%E1%B5%83%CB%A1%E2%81%BF%E1%B5%89%CB%A2%CB%A2%E2%9F%A1+%DD%81+%DD%81)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crimson&pause=1000&color=9277CB&center=true&vCenter=true&width=435&lines=%DD%81+%E2%9F%A1%CB%A2%E1%B5%98%CA%B3%E1%B5%97%E1%B5%83%CB%A1%E1%B5%92%E1%B5%8D%E1%B6%A6+%CB%A3+%CA%B8%E1%B5%98%E1%B5%89%CB%A1%E1%B6%A6%E1%B5%83%E2%81%BF%E1%B5%8D+%E2%81%BD%E1%B5%90%CA%B8+%E1%B5%92%E1%B6%9C%E2%81%BE+%E1%B4%BF%E1%B5%89%E1%B5%83%CB%A1%E2%81%BF%E1%B5%89%CB%A2%CB%A2%E2%9F%A1+%DD%81+%DD%81)](https://git.io/typing-svg)
 
 ---
 
