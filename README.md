@@ -31,11 +31,14 @@
   <br>
  <p align="center">𑣲ᢉ╚═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╝𑣲ᢉ
   </a>
-  <p align="center">
-     <a href="https://littledove.atabook.org/"><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-9277CB?style=flat&textColor=white"
+  
 <p align="center">
      <a href="https://pearlescentdream.straw.page/"><img src="https://img.shields.io/badge/%20ˢᵗʳᵃʷ.-C0C0C0?style=flat&textColor=white"    <p align="center">
-     <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-9277CB?style=flat&textColor=white"              
+     <a 
+       <p align="center">
+     <a href="https://littledove.atabook.org/"><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-9277CB?style=flat&textColor=white"
+                                                  <p align="center">
+       <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-C0C0C0?style=flat&textColor=white"              
     
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&redirect=true">
