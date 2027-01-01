@@ -31,6 +31,10 @@
   <br>
  <p align="center">𑣲ᢉ╚═══*.·:·.☽✧    ✦    ✧☾.·:·.*═══╝𑣲ᢉ
   </a>
+  <p align="center">
+     <a href=""><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-9277CB?style=flat&textColor=white"
+                  
+    
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=9586b3&bar_color_cover=false">
