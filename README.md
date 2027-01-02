@@ -8,7 +8,7 @@
 
 <p align="center">
   
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crimson&pause=1000&color=C0C0C0&center=true&vCenter=true&width=435&lines=%DD%81+%E2%9F%A1%CB%A2%E1%B5%98%CA%B3%E1%B5%97%E1%B5%83%CB%A1%E1%B5%92%E1%B5%8D%E1%B6%A6+%CB%A3+%CA%B8%E1%B5%98%E1%B5%89%CB%A1%E1%B6%A6%E1%B5%83%E2%81%BF%E1%B5%8D+%E2%81%BD%E1%B5%90%CA%B8+%E1%B5%92%E1%B6%9C%E2%81%BE+%E1%B4%BF%E1%B5%89%E1%B5%83%CB%A1%E2%81%BF%E1%B5%89%CB%A2%CB%A2%E2%9F%A1+%DD%81+%DD%81)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crimson&pause=1000&color=483C6F&center=true&vCenter=true&width=435&lines=%DD%81+%E2%9F%A1%CB%A2%E1%B5%98%CA%B3%E1%B5%97%E1%B5%83%CB%A1%E1%B5%92%E1%B5%8D%E1%B6%A6+%CB%A3+%CA%B8%E1%B5%98%E1%B5%89%CB%A1%E1%B6%A6%E1%B5%83%E2%81%BF%E1%B5%8D+%E2%81%BD%E1%B5%90%CA%B8+%E1%B5%92%E1%B6%9C%E2%81%BE+%E1%B4%BF%E1%B5%89%E1%B5%83%CB%A1%E2%81%BF%E1%B5%89%CB%A2%CB%A2%E2%9F%A1+%DD%81+%DD%81)](https://git.io/typing-svg)
 
 ---
 
@@ -37,12 +37,12 @@
   </a>
   
 <p align="center">
-     <a href="https://pearlescentdream.straw.page/"><img src="https://img.shields.io/badge/%20ˢᵗʳᵃʷ.-C0C0C0?style=flat&textColor=white"   <p align="center"
+     <a href="https://pearlescentdream.straw.page/"><img src="https://img.shields.io/badge/%20ˢᵗʳᵃʷ.-483C6F?style=flat&textColor=white"   <p align="center"
      <a 
        <p align="center">
-     <a href="https://littledove.atabook.org/"><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-9277CB?style=flat&textColor=white"
+     <a href="https://littledove.atabook.org/"><img src="https://img.shields.io/badge/%20ᵃᵗᵃ.-806BA6?style=flat&textColor=white"
                                                   <p align="center">
-       <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-C0C0C0?style=flat&textColor=white"             
+       <a href="https://emperorssmile.carrd.co/"><img src="https://img.shields.io/badge/%20ᶜᵃʳʳᵈ.-81BADA?style=flat&textColor=white"             
        <p align="center">                                         
                                               
 <br>
