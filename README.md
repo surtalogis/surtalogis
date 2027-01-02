@@ -5,7 +5,6 @@
   
   ![Views](https://komarev.com/ghpvc/?username=Moon-Jellie&color=9277CB&label=݁˖Ი𐑼⋆&<p=align="center">&base=1000)
 
-<img width="1280" height="111" alt="tumblr_3c37ef887d676006a9dbc4cc366e0bd7_fc4eeefd_1280__fliter--dark-blue-sepia__channel--red__mode--color" src="https://github.com/user-attachments/assets/b33ee860-784b-495b-b6c9-7b40407cfaad" />
 
 <p align="center">
   
