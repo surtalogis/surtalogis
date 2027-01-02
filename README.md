@@ -1,9 +1,11 @@
 
 
+
 <p align="center"
   
   ![Views](https://komarev.com/ghpvc/?username=Moon-Jellie&color=9277CB&label=݁˖Ი𐑼⋆&<p=align="center">&base=1000)
 
+<img width="1280" height="111" alt="tumblr_3c37ef887d676006a9dbc4cc366e0bd7_fc4eeefd_1280__fliter--dark-blue-sepia__channel--red__mode--color" src="https://github.com/user-attachments/assets/b33ee860-784b-495b-b6c9-7b40407cfaad" />
 
 <p align="center">
   
@@ -53,7 +55,8 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=thatoneunwanted&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=9586b3&bar_color_cover=false">
  
   ---
-  
+  <img width="1500" height="500" alt="Untitled581_20270102073915" src="https://github.com/user-attachments/assets/c795d6bc-bdc7-41a4-9b49-5103d9471ef6" />
+
 <details align="center">
  <summary>⋆ᵉˣᵗʳᵃ⋆</summary>
   <br>
