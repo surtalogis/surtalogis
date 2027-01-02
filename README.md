@@ -3,6 +3,7 @@
 <p align="center"
   
   ![Views](https://komarev.com/ghpvc/?username=Moon-Jellie&color=9277CB&label=݁˖Ი𐑼⋆&<p=align="center">&base=1000)
+<img width="1500" height="500" alt="Untitled581_20270102065542__fliter--dark-blue-sepia__channel--red__mode--lighten" src="https://github.com/user-attachments/assets/3d021c15-d834-4a98-a626-d9c85d31f587" />
 
 <p align="center">
   
