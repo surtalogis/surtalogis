@@ -1,4 +1,5 @@
-<img width="1280" height="96" alt="tumblr_7aafc1d0f751abdd24814ecb4870ad2d_f270b5b3_1280" src="https://github.com/user-attachments/assets/2a3a4e79-5cda-4015-98d3-615e97b2ed9c" />
+<p align="center">
+<img width="1290" height="96" alt="tumblr_7aafc1d0f751abdd24814ecb4870ad2d_f270b5b3_1280" src="https://github.com/user-attachments/assets/2a3a4e79-5cda-4015-98d3-615e97b2ed9c"/>
 
 <p align="center"
   
